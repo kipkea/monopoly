@@ -1,0 +1,1212 @@
+{
+    "ConfigVersion": "1.0.0",
+    "GameTitle": "เกมเศรษฐี ประเทศไทย (Thai Monopoly 3D)",
+    "Rules": {
+        "CurrencySymbol": "฿",
+        "StartingMoney": 15000,
+        "PassGoReward": 2000,
+        "LandOnGoBonus": 4000,
+        "JailFine": 500,
+        "MaxJailTurns": 3,
+        "MaxConsecutiveDoubles": 3,
+        "MaxHousesPerProperty": 4,
+        "MonopolyRentMultiplier": 2.0,
+        "MortgageRate": 0.5,
+        "UnmortgageInterestRate": 0.10000000149011612,
+        "CollectTaxInFreeParking": true,
+        "AllowBuildWithoutFullMonopoly": false,
+        "AllowAuctionOnSkip": false,
+        "MaxTurnsLimit": 0,
+        "TurnTimeLimitSeconds": 0.0
+    },
+    "Tiles": [
+        {
+            "Index": 0,
+            "Name": "จุดเริ่มต้น (GO)",
+            "Type": 0,
+            "ColorGroup": 0,
+            "Price": 0,
+            "HouseCost": 0,
+            "MortgageValue": 0,
+            "Rents": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "TaxAmount": 0,
+            "CustomColorHex": "",
+            "CustomModelKey": ""
+        },
+        {
+            "Index": 1,
+            "Name": "นครนายก",
+            "Type": 1,
+            "ColorGroup": 1,
+            "Price": 600,
+            "HouseCost": 500,
+            "MortgageValue": 300,
+            "Rents": [
+                20,
+                100,
+                300,
+                900,
+                1600,
+                2500
+            ],
+            "TaxAmount": 0,
+            "CustomColorHex": "",
+            "CustomModelKey": ""
+        },
+        {
+            "Index": 2,
+            "Name": "หีบสมบัติ",
+            "Type": 2,
+            "ColorGroup": 0,
+            "Price": 0,
+            "HouseCost": 0,
+            "MortgageValue": 0,
+            "Rents": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "TaxAmount": 0,
+            "CustomColorHex": "",
+            "CustomModelKey": ""
+        },
+        {
+            "Index": 3,
+            "Name": "ฉะเชิงเทรา",
+            "Type": 1,
+            "ColorGroup": 1,
+            "Price": 600,
+            "HouseCost": 500,
+            "MortgageValue": 300,
+            "Rents": [
+                40,
+                200,
+                600,
+                1800,
+                3200,
+                4500
+            ],
+            "TaxAmount": 0,
+            "CustomColorHex": "",
+            "CustomModelKey": ""
+        },
+        {
+            "Index": 4,
+            "Name": "ภาษีเงินได้",
+            "Type": 3,
+            "ColorGroup": 0,
+            "Price": 0,
+            "HouseCost": 0,
+            "MortgageValue": 0,
+            "Rents": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "TaxAmount": 2000,
+            "CustomColorHex": "",
+            "CustomModelKey": ""
+        },
+        {
+            "Index": 5,
+            "Name": "สถานีรถไฟหัวลำโพง",
+            "Type": 4,
+            "ColorGroup": 9,
+            "Price": 2000,
+            "HouseCost": 0,
+            "MortgageValue": 1000,
+            "Rents": [
+                250,
+                500,
+                1000,
+                2000,
+                2000,
+                2000
+            ],
+            "TaxAmount": 0,
+            "CustomColorHex": "",
+            "CustomModelKey": ""
+        },
+        {
+            "Index": 6,
+            "Name": "พระนครศรีอยุธยา",
+            "Type": 1,
+            "ColorGroup": 2,
+            "Price": 1000,
+            "HouseCost": 500,
+            "MortgageValue": 500,
+            "Rents": [
+                60,
+                300,
+                900,
+                2700,
+                4000,
+                5500
+            ],
+            "TaxAmount": 0,
+            "CustomColorHex": "",
+            "CustomModelKey": ""
+        },
+        {
+            "Index": 7,
+            "Name": "เสี่ยงดวง",
+            "Type": 5,
+            "ColorGroup": 0,
+            "Price": 0,
+            "HouseCost": 0,
+            "MortgageValue": 0,
+            "Rents": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "TaxAmount": 0,
+            "CustomColorHex": "",
+            "CustomModelKey": ""
+        },
+        {
+            "Index": 8,
+            "Name": "ลพบุรี",
+            "Type": 1,
+            "ColorGroup": 2,
+            "Price": 1000,
+            "HouseCost": 500,
+            "MortgageValue": 500,
+            "Rents": [
+                60,
+                300,
+                900,
+                2700,
+                4000,
+                5500
+            ],
+            "TaxAmount": 0,
+            "CustomColorHex": "",
+            "CustomModelKey": ""
+        },
+        {
+            "Index": 9,
+            "Name": "สระบุรี",
+            "Type": 1,
+            "ColorGroup": 2,
+            "Price": 1200,
+            "HouseCost": 500,
+            "MortgageValue": 600,
+            "Rents": [
+                80,
+                400,
+                1000,
+                3000,
+                4500,
+                6000
+            ],
+            "TaxAmount": 0,
+            "CustomColorHex": "",
+            "CustomModelKey": ""
+        },
+        {
+            "Index": 10,
+            "Name": "คุก / เยี่ยมคุก",
+            "Type": 6,
+            "ColorGroup": 0,
+            "Price": 0,
+            "HouseCost": 0,
+            "MortgageValue": 0,
+            "Rents": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "TaxAmount": 0,
+            "CustomColorHex": "",
+            "CustomModelKey": ""
+        },
+        {
+            "Index": 11,
+            "Name": "กาญจนบุรี",
+            "Type": 1,
+            "ColorGroup": 3,
+            "Price": 1400,
+            "HouseCost": 1000,
+            "MortgageValue": 700,
+            "Rents": [
+                100,
+                500,
+                1500,
+                4500,
+                6250,
+                7500
+            ],
+            "TaxAmount": 0,
+            "CustomColorHex": "",
+            "CustomModelKey": ""
+        },
+        {
+            "Index": 12,
+            "Name": "การไฟฟ้า",
+            "Type": 7,
+            "ColorGroup": 10,
+            "Price": 1500,
+            "HouseCost": 0,
+            "MortgageValue": 750,
+            "Rents": [
+                40,
+                100,
+                100,
+                100,
+                100,
+                100
+            ],
+            "TaxAmount": 0,
+            "CustomColorHex": "",
+            "CustomModelKey": ""
+        },
+        {
+            "Index": 13,
+            "Name": "สุพรรณบุรี",
+            "Type": 1,
+            "ColorGroup": 3,
+            "Price": 1400,
+            "HouseCost": 1000,
+            "MortgageValue": 700,
+            "Rents": [
+                100,
+                500,
+                1500,
+                4500,
+                6250,
+                7500
+            ],
+            "TaxAmount": 0,
+            "CustomColorHex": "",
+            "CustomModelKey": ""
+        },
+        {
+            "Index": 14,
+            "Name": "นครปฐม",
+            "Type": 1,
+            "ColorGroup": 3,
+            "Price": 1600,
+            "HouseCost": 1000,
+            "MortgageValue": 800,
+            "Rents": [
+                120,
+                600,
+                1800,
+                5000,
+                7000,
+                9000
+            ],
+            "TaxAmount": 0,
+            "CustomColorHex": "",
+            "CustomModelKey": ""
+        },
+        {
+            "Index": 15,
+            "Name": "ท่าเรือคลองเตย",
+            "Type": 4,
+            "ColorGroup": 9,
+            "Price": 2000,
+            "HouseCost": 0,
+            "MortgageValue": 1000,
+            "Rents": [
+                250,
+                500,
+                1000,
+                2000,
+                2000,
+                2000
+            ],
+            "TaxAmount": 0,
+            "CustomColorHex": "",
+            "CustomModelKey": ""
+        },
+        {
+            "Index": 16,
+            "Name": "ราชบุรี",
+            "Type": 1,
+            "ColorGroup": 4,
+            "Price": 1800,
+            "HouseCost": 1000,
+            "MortgageValue": 900,
+            "Rents": [
+                140,
+                700,
+                2000,
+                5500,
+                7500,
+                9500
+            ],
+            "TaxAmount": 0,
+            "CustomColorHex": "",
+            "CustomModelKey": ""
+        },
+        {
+            "Index": 17,
+            "Name": "หีบสมบัติ",
+            "Type": 2,
+            "ColorGroup": 0,
+            "Price": 0,
+            "HouseCost": 0,
+            "MortgageValue": 0,
+            "Rents": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "TaxAmount": 0,
+            "CustomColorHex": "",
+            "CustomModelKey": ""
+        },
+        {
+            "Index": 18,
+            "Name": "เพชรบุรี",
+            "Type": 1,
+            "ColorGroup": 4,
+            "Price": 1800,
+            "HouseCost": 1000,
+            "MortgageValue": 900,
+            "Rents": [
+                140,
+                700,
+                2000,
+                5500,
+                7500,
+                9500
+            ],
+            "TaxAmount": 0,
+            "CustomColorHex": "",
+            "CustomModelKey": ""
+        },
+        {
+            "Index": 19,
+            "Name": "หัวหิน",
+            "Type": 1,
+            "ColorGroup": 4,
+            "Price": 2000,
+            "HouseCost": 1000,
+            "MortgageValue": 1000,
+            "Rents": [
+                160,
+                800,
+                2200,
+                6000,
+                8000,
+                10000
+            ],
+            "TaxAmount": 0,
+            "CustomColorHex": "",
+            "CustomModelKey": ""
+        },
+        {
+            "Index": 20,
+            "Name": "จอดรถฟรี",
+            "Type": 8,
+            "ColorGroup": 0,
+            "Price": 0,
+            "HouseCost": 0,
+            "MortgageValue": 0,
+            "Rents": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "TaxAmount": 0,
+            "CustomColorHex": "",
+            "CustomModelKey": ""
+        },
+        {
+            "Index": 21,
+            "Name": "นครราชสีมา",
+            "Type": 1,
+            "ColorGroup": 5,
+            "Price": 2200,
+            "HouseCost": 1500,
+            "MortgageValue": 1100,
+            "Rents": [
+                180,
+                900,
+                2500,
+                7000,
+                8750,
+                10500
+            ],
+            "TaxAmount": 0,
+            "CustomColorHex": "",
+            "CustomModelKey": ""
+        },
+        {
+            "Index": 22,
+            "Name": "เสี่ยงดวง",
+            "Type": 5,
+            "ColorGroup": 0,
+            "Price": 0,
+            "HouseCost": 0,
+            "MortgageValue": 0,
+            "Rents": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "TaxAmount": 0,
+            "CustomColorHex": "",
+            "CustomModelKey": ""
+        },
+        {
+            "Index": 23,
+            "Name": "ขอนแก่น",
+            "Type": 1,
+            "ColorGroup": 5,
+            "Price": 2200,
+            "HouseCost": 1500,
+            "MortgageValue": 1100,
+            "Rents": [
+                180,
+                900,
+                2500,
+                7000,
+                8750,
+                10500
+            ],
+            "TaxAmount": 0,
+            "CustomColorHex": "",
+            "CustomModelKey": ""
+        },
+        {
+            "Index": 24,
+            "Name": "อุดรธานี",
+            "Type": 1,
+            "ColorGroup": 5,
+            "Price": 2400,
+            "HouseCost": 1500,
+            "MortgageValue": 1200,
+            "Rents": [
+                200,
+                1000,
+                3000,
+                7500,
+                9250,
+                11000
+            ],
+            "TaxAmount": 0,
+            "CustomColorHex": "",
+            "CustomModelKey": ""
+        },
+        {
+            "Index": 25,
+            "Name": "สนามบินดอนเมือง",
+            "Type": 4,
+            "ColorGroup": 9,
+            "Price": 2000,
+            "HouseCost": 0,
+            "MortgageValue": 1000,
+            "Rents": [
+                250,
+                500,
+                1000,
+                2000,
+                2000,
+                2000
+            ],
+            "TaxAmount": 0,
+            "CustomColorHex": "",
+            "CustomModelKey": ""
+        },
+        {
+            "Index": 26,
+            "Name": "เชียงราย",
+            "Type": 1,
+            "ColorGroup": 6,
+            "Price": 2600,
+            "HouseCost": 1500,
+            "MortgageValue": 1300,
+            "Rents": [
+                220,
+                1100,
+                3300,
+                8000,
+                9750,
+                11500
+            ],
+            "TaxAmount": 0,
+            "CustomColorHex": "",
+            "CustomModelKey": ""
+        },
+        {
+            "Index": 27,
+            "Name": "ลำปาง",
+            "Type": 1,
+            "ColorGroup": 6,
+            "Price": 2600,
+            "HouseCost": 1500,
+            "MortgageValue": 1300,
+            "Rents": [
+                220,
+                1100,
+                3300,
+                8000,
+                9750,
+                11500
+            ],
+            "TaxAmount": 0,
+            "CustomColorHex": "",
+            "CustomModelKey": ""
+        },
+        {
+            "Index": 28,
+            "Name": "การประปา",
+            "Type": 7,
+            "ColorGroup": 10,
+            "Price": 1500,
+            "HouseCost": 0,
+            "MortgageValue": 750,
+            "Rents": [
+                40,
+                100,
+                100,
+                100,
+                100,
+                100
+            ],
+            "TaxAmount": 0,
+            "CustomColorHex": "",
+            "CustomModelKey": ""
+        },
+        {
+            "Index": 29,
+            "Name": "เชียงใหม่",
+            "Type": 1,
+            "ColorGroup": 6,
+            "Price": 2800,
+            "HouseCost": 1500,
+            "MortgageValue": 1400,
+            "Rents": [
+                240,
+                1200,
+                3600,
+                8500,
+                10250,
+                12000
+            ],
+            "TaxAmount": 0,
+            "CustomColorHex": "",
+            "CustomModelKey": ""
+        },
+        {
+            "Index": 30,
+            "Name": "ไปเข้าคุก!",
+            "Type": 9,
+            "ColorGroup": 0,
+            "Price": 0,
+            "HouseCost": 0,
+            "MortgageValue": 0,
+            "Rents": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "TaxAmount": 0,
+            "CustomColorHex": "",
+            "CustomModelKey": ""
+        },
+        {
+            "Index": 31,
+            "Name": "ชลบุรี",
+            "Type": 1,
+            "ColorGroup": 7,
+            "Price": 3000,
+            "HouseCost": 2000,
+            "MortgageValue": 1500,
+            "Rents": [
+                260,
+                1300,
+                3900,
+                9000,
+                11000,
+                12750
+            ],
+            "TaxAmount": 0,
+            "CustomColorHex": "",
+            "CustomModelKey": ""
+        },
+        {
+            "Index": 32,
+            "Name": "พัทยา",
+            "Type": 1,
+            "ColorGroup": 7,
+            "Price": 3000,
+            "HouseCost": 2000,
+            "MortgageValue": 1500,
+            "Rents": [
+                260,
+                1300,
+                3900,
+                9000,
+                11000,
+                12750
+            ],
+            "TaxAmount": 0,
+            "CustomColorHex": "",
+            "CustomModelKey": ""
+        },
+        {
+            "Index": 33,
+            "Name": "หีบสมบัติ",
+            "Type": 2,
+            "ColorGroup": 0,
+            "Price": 0,
+            "HouseCost": 0,
+            "MortgageValue": 0,
+            "Rents": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "TaxAmount": 0,
+            "CustomColorHex": "",
+            "CustomModelKey": ""
+        },
+        {
+            "Index": 34,
+            "Name": "ระยอง",
+            "Type": 1,
+            "ColorGroup": 7,
+            "Price": 3200,
+            "HouseCost": 2000,
+            "MortgageValue": 1600,
+            "Rents": [
+                280,
+                1500,
+                4500,
+                10000,
+                12000,
+                14000
+            ],
+            "TaxAmount": 0,
+            "CustomColorHex": "",
+            "CustomModelKey": ""
+        },
+        {
+            "Index": 35,
+            "Name": "สนามบินสุวรรณภูมิ",
+            "Type": 4,
+            "ColorGroup": 9,
+            "Price": 2000,
+            "HouseCost": 0,
+            "MortgageValue": 1000,
+            "Rents": [
+                250,
+                500,
+                1000,
+                2000,
+                2000,
+                2000
+            ],
+            "TaxAmount": 0,
+            "CustomColorHex": "",
+            "CustomModelKey": ""
+        },
+        {
+            "Index": 36,
+            "Name": "เสี่ยงดวง",
+            "Type": 5,
+            "ColorGroup": 0,
+            "Price": 0,
+            "HouseCost": 0,
+            "MortgageValue": 0,
+            "Rents": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "TaxAmount": 0,
+            "CustomColorHex": "",
+            "CustomModelKey": ""
+        },
+        {
+            "Index": 37,
+            "Name": "ภูเก็ต",
+            "Type": 1,
+            "ColorGroup": 8,
+            "Price": 3500,
+            "HouseCost": 2000,
+            "MortgageValue": 1750,
+            "Rents": [
+                350,
+                1750,
+                5000,
+                11000,
+                13000,
+                15000
+            ],
+            "TaxAmount": 0,
+            "CustomColorHex": "",
+            "CustomModelKey": ""
+        },
+        {
+            "Index": 38,
+            "Name": "ภาษีฟุ่มเฟือย",
+            "Type": 3,
+            "ColorGroup": 0,
+            "Price": 0,
+            "HouseCost": 0,
+            "MortgageValue": 0,
+            "Rents": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "TaxAmount": 1000,
+            "CustomColorHex": "",
+            "CustomModelKey": ""
+        },
+        {
+            "Index": 39,
+            "Name": "กรุงเทพมหานคร",
+            "Type": 1,
+            "ColorGroup": 8,
+            "Price": 4000,
+            "HouseCost": 2000,
+            "MortgageValue": 2000,
+            "Rents": [
+                500,
+                2000,
+                6000,
+                14000,
+                17000,
+                20000
+            ],
+            "TaxAmount": 0,
+            "CustomColorHex": "",
+            "CustomModelKey": ""
+        }
+    ],
+    "ChanceCards": [
+        {
+            "Title": "เดินทางไปจุดเริ่มต้น",
+            "Description": "เดินไปที่จุดเริ่มต้น (GO) รับเงินเดือนทันที",
+            "Deck": 0,
+            "ActionType": 2,
+            "Value": 0,
+            "SecondaryValue": 0,
+            "TargetTileIndex": 0
+        },
+        {
+            "Title": "เที่ยวกรุงเทพมหานคร",
+            "Description": "เดินทางไปกรุงเทพมหานครทันที",
+            "Deck": 0,
+            "ActionType": 2,
+            "Value": 0,
+            "SecondaryValue": 0,
+            "TargetTileIndex": 39
+        },
+        {
+            "Title": "เที่ยวเชียงใหม่",
+            "Description": "เดินทางไปเชียงใหม่ (ผ่านจุดเริ่มต้นรับเงิน)",
+            "Deck": 0,
+            "ActionType": 2,
+            "Value": 0,
+            "SecondaryValue": 0,
+            "TargetTileIndex": 29
+        },
+        {
+            "Title": "ถูกรางวัลสลาก",
+            "Description": "รับเงินรางวัล 1,500 บาท",
+            "Deck": 0,
+            "ActionType": 0,
+            "Value": 1500,
+            "SecondaryValue": 0,
+            "TargetTileIndex": -1
+        },
+        {
+            "Title": "ใบสั่งจราจร",
+            "Description": "จ่ายค่าปรับ 500 บาท",
+            "Deck": 0,
+            "ActionType": 1,
+            "Value": 500,
+            "SecondaryValue": 0,
+            "TargetTileIndex": -1
+        },
+        {
+            "Title": "ถอยหลัง 3 ช่อง",
+            "Description": "เดินถอยหลัง 3 ช่อง",
+            "Deck": 0,
+            "ActionType": 3,
+            "Value": -3,
+            "SecondaryValue": 0,
+            "TargetTileIndex": -1
+        },
+        {
+            "Title": "เข้าคุกทันที!",
+            "Description": "ไปเข้าคุกโดยไม่ได้รับเงินผ่านจุดเริ่มต้น",
+            "Deck": 0,
+            "ActionType": 4,
+            "Value": 0,
+            "SecondaryValue": 0,
+            "TargetTileIndex": -1
+        },
+        {
+            "Title": "บัตรออกจากคุกฟรี",
+            "Description": "เก็บไว้ใช้ตอนติดคุกได้ 1 ครั้ง",
+            "Deck": 0,
+            "ActionType": 5,
+            "Value": 0,
+            "SecondaryValue": 0,
+            "TargetTileIndex": -1
+        },
+        {
+            "Title": "ซ่อมแซมอาคาร",
+            "Description": "จ่ายค่าซ่อมบ้านหลังละ 250 บาท โรงแรมหลังละ 1,000 บาท",
+            "Deck": 0,
+            "ActionType": 8,
+            "Value": 250,
+            "SecondaryValue": 1000,
+            "TargetTileIndex": -1
+        },
+        {
+            "Title": "เลี้ยงเพื่อนทั้งวง",
+            "Description": "จ่ายให้ผู้เล่นทุกคนคนละ 500 บาท",
+            "Deck": 0,
+            "ActionType": 7,
+            "Value": 500,
+            "SecondaryValue": 0,
+            "TargetTileIndex": -1
+        }
+    ],
+    "CommunityChestCards": [
+        {
+            "Title": "โบนัสประจำปี",
+            "Description": "รับเงินปันผลจากธนาคาร 2,000 บาท",
+            "Deck": 1,
+            "ActionType": 0,
+            "Value": 2000,
+            "SecondaryValue": 0,
+            "TargetTileIndex": -1
+        },
+        {
+            "Title": "คืนภาษี",
+            "Description": "ได้รับเงินคืนภาษี 1,000 บาท",
+            "Deck": 1,
+            "ActionType": 0,
+            "Value": 1000,
+            "SecondaryValue": 0,
+            "TargetTileIndex": -1
+        },
+        {
+            "Title": "ค่ารักษาพยาบาล",
+            "Description": "จ่ายค่ารักษาพยาบาล 1,000 บาท",
+            "Deck": 1,
+            "ActionType": 1,
+            "Value": 1000,
+            "SecondaryValue": 0,
+            "TargetTileIndex": -1
+        },
+        {
+            "Title": "วันเกิดของคุณ!",
+            "Description": "รับของขวัญจากผู้เล่นทุกคนคนละ 500 บาท",
+            "Deck": 1,
+            "ActionType": 6,
+            "Value": 500,
+            "SecondaryValue": 0,
+            "TargetTileIndex": -1
+        },
+        {
+            "Title": "บัตรออกจากคุกฟรี",
+            "Description": "เก็บไว้ใช้ตอนติดคุกได้ 1 ครั้ง",
+            "Deck": 1,
+            "ActionType": 5,
+            "Value": 0,
+            "SecondaryValue": 0,
+            "TargetTileIndex": -1
+        },
+        {
+            "Title": "เข้าคุกทันที!",
+            "Description": "ไปเข้าคุกโดยไม่ได้รับเงินผ่านจุดเริ่มต้น",
+            "Deck": 1,
+            "ActionType": 4,
+            "Value": 0,
+            "SecondaryValue": 0,
+            "TargetTileIndex": -1
+        },
+        {
+            "Title": "ขายหุ้นได้กำไร",
+            "Description": "รับเงิน 1,200 บาท",
+            "Deck": 1,
+            "ActionType": 0,
+            "Value": 1200,
+            "SecondaryValue": 0,
+            "TargetTileIndex": -1
+        },
+        {
+            "Title": "ค่าบำรุงถนน",
+            "Description": "จ่ายค่าบำรุงบ้านหลังละ 400 บาท โรงแรมหลังละ 1,150 บาท",
+            "Deck": 1,
+            "ActionType": 8,
+            "Value": 400,
+            "SecondaryValue": 1150,
+            "TargetTileIndex": -1
+        }
+    ],
+    "ModelOverrides": [
+        {
+            "ObjectKey": "BoardBase",
+            "BundleFileName": "",
+            "AssetName": "",
+            "Scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+            },
+            "PositionOffset": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "RotationEuler": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "ObjectKey": "BoardCenterpiece",
+            "BundleFileName": "",
+            "AssetName": "",
+            "Scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+            },
+            "PositionOffset": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "RotationEuler": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "ObjectKey": "Token_Player0",
+            "BundleFileName": "",
+            "AssetName": "",
+            "Scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+            },
+            "PositionOffset": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "RotationEuler": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "ObjectKey": "Token_Player1",
+            "BundleFileName": "",
+            "AssetName": "",
+            "Scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+            },
+            "PositionOffset": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "RotationEuler": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "ObjectKey": "Token_Player2",
+            "BundleFileName": "",
+            "AssetName": "",
+            "Scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+            },
+            "PositionOffset": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "RotationEuler": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "ObjectKey": "Token_Player3",
+            "BundleFileName": "",
+            "AssetName": "",
+            "Scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+            },
+            "PositionOffset": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "RotationEuler": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "ObjectKey": "House",
+            "BundleFileName": "",
+            "AssetName": "",
+            "Scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+            },
+            "PositionOffset": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "RotationEuler": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "ObjectKey": "Hotel",
+            "BundleFileName": "",
+            "AssetName": "",
+            "Scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+            },
+            "PositionOffset": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "RotationEuler": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "ObjectKey": "Dice",
+            "BundleFileName": "",
+            "AssetName": "",
+            "Scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+            },
+            "PositionOffset": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "RotationEuler": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "ObjectKey": "TileStandard",
+            "BundleFileName": "",
+            "AssetName": "",
+            "Scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+            },
+            "PositionOffset": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "RotationEuler": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "ObjectKey": "TileCorner",
+            "BundleFileName": "",
+            "AssetName": "",
+            "Scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+            },
+            "PositionOffset": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "RotationEuler": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        }
+    ]
+}

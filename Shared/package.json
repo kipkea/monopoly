@@ -1,0 +1,7 @@
+{
+  "name": "com.thai.monopoly.shared",
+  "version": "1.0.0",
+  "displayName": "Thai Monopoly Shared Core",
+  "description": "Shared data models, Thai Monopoly rules/board config, AssetBundle model loader, and procedural 3D fallback factory for MonopolyGame and MonopolyAdmin.",
+  "unity": "6000.0"
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Monopoly.Shared.Editor",
+  "rootNamespace": "Monopoly.Shared.Editor",
+  "references": [
+    "Monopoly.Shared"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}
